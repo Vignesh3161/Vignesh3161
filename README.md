@@ -1,5 +1,5 @@
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" />
+  <img height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTZ5M2lmMXZtem5nOHZ1cXloMG44bDExZ2J2OGNxeGF0Z3F6b2JiNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/66M6ZwJkTLYikvhrqZ/giphy.gif" />
 </div>
 
 <h1 align="center">💫 Hi there! I'm Vignesh S 👋</h1>
