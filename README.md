@@ -109,15 +109,6 @@ I am a highly motivated **Master of Computer Applications (MCA)** candidate (Gra
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Vignesh3161&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Vignesh's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vignesh3161&layout=compact&theme=tokyonight&langs_count=6" alt="Vignesh's Top Languages" />
-</p>
-
----
-
 ### 📬 Let's Connect!
 
 * 💼 **LinkedIn:** [/in/vignesh-s-software](https://linkedin.com/in/vignesh-s-software)
