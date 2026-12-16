@@ -1,121 +1,105 @@
+<!-- <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0C,50:093E78,100:0F172A&height=190&section=header&text=Vignesh%20S&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20%26%20Security%20Architect&descSize=15&descAlignY=58&descColor=A3E635&animation=fadeIn" alt="Vignesh S Header" />
+</div> -->
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=ACID-Compliant+Distributed+%26+Financial+Systems;100%2B+Hardened+Endpoints+%E2%80%A2+JWT+%E2%80%A2+RBAC+%E2%80%A2+AES-256;Node.js+%E2%80%A2+Spring+Boot+3+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis" alt="Tagline" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/vignesh-s-software"><img src="https://img.shields.io/badge/LinkedIn-0B0B0C?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
+  <a href="mailto:vickysvignesh3161@gmail.com"><img src="https://img.shields.io/badge/Email-0B0B0C?style=for-the-badge&logo=gmail&logoColor=A3E635" alt="Email" /></a>
+  <a href="https://github.com/Vignesh3161"><img src="https://img.shields.io/badge/GitHub-0B0B0C?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Vignesh3161&label=VIEWS&color=093E78&style=for-the-badge" alt="Profile Views" />
+</p>
+
+---
+
+### 👋 About Me
+
+Backend-focused **Full Stack Developer** and **MCA '26 graduate** (RVS College of Arts and Science, Coimbatore · CGPA 7.8) specializing in distributed architectures, ACID-compliant transactional engines, and zero-trust API security.
+
+* 🔐 **Security Engineering:** Hardening APIs with JWT, OAuth2, RBAC, AES-256 encryption, and `x-nonce` replay defense.
+* ⚡ **Real-Time & Distributed Systems:** Scaling multi-instance synchronization via Socket.IO, Redis Pub/Sub, and geospatial indexing.
+* 🏦 **Transactional Integrity:** Designing double-entry financial ledgers and atomic database workflows with zero drift.
+
+---
+
+### 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=js,java,nodejs,express,spring,react,postgres,mongodb,redis,docker,git,postman&perline=6&theme=dark" alt="Tech Stack Icons" />
+</p>
+
+<p align="center">
+  <kbd>RESTful APIs</kbd> <kbd>Socket.IO</kbd> <kbd>Redis Pub/Sub</kbd> <kbd>JWT &amp; OAuth2</kbd> <kbd>RBAC</kbd> <kbd>AES-256</kbd> <kbd>XSS / SQLi / NoSQLi Defense</kbd> <kbd>Node-cron</kbd>
+</p>
+
+---
+
+### 💼 Experience
+
+#### 🚀 Software Developer Intern — **Flare Minds Technology**
+> `Sep 2025 – Mar 2026` · *Backend Systems & Real-Time Operations (RightTouch)*
+
+* Engineered a high-concurrency geolocation dispatch engine using **Node.js** and **MongoDB `$nearSphere`** indexing.
+* Scaled live driver–customer synchronization using **Socket.IO + Redis Pub/Sub** across multi-instance cloud deployments.
+* Standardized JWT/RBAC and input sanitization, securing **100+ endpoints** against XSS, SQLi, and NoSQL injection.
+* Built ACID-compliant settlement ledgers with zero discrepancies, automated `Node-cron` bookings, and a Cloudinary KYC media pipeline.
+
+#### ☕ Java Development Intern — **Altalya Solutions Pvt. Ltd.**
+> `Oct 2024 – Nov 2024` · *Enterprise LMS Backend*
+
+* Built modular, production-ready RESTful APIs for a Java-based Learning Management System with global exception handling.
+* Conducted peer code reviews to enforce clean OOP design and multi-tiered architecture standards.
+
+---
+
+### 🏗️ Featured Projects
+
+#### 🏦 [Bank Management System](https://github.com/Vignesh3161/Bank_Management_System)
+![Node.js](https://img.shields.io/badge/Node.js-0B0B0C?style=flat-square&logo=nodedotjs&logoColor=A3E635)
+![React](https://img.shields.io/badge/React-0B0B0C?style=flat-square&logo=react&logoColor=38BDF8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0B0C?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![Redis](https://img.shields.io/badge/Redis-0B0B0C?style=flat-square&logo=redis&logoColor=F87171)
+
+* **Core Banking & Double-Entry Ledger:** ACID-compliant transaction engine with atomic rollbacks and zero balance drift.
+* **Defense-in-Depth Security:** Dynamic Redis rate limiting (`100 req/min`), `x-nonce` + timestamp replay protection, and AES-256 PII encryption.
+* **5 RBAC Portals:** Isolated workspaces for Customer, Teller, Manager, Auditor, and System Admin roles.
+
+#### 👥 [Employee Management System](https://github.com/Vignesh3161/Employee_Management_System)
+![Spring Boot 3](https://img.shields.io/badge/Spring_Boot_3-0B0B0C?style=flat-square&logo=springboot&logoColor=A3E635)
+![React](https://img.shields.io/badge/React_Vite-0B0B0C?style=flat-square&logo=react&logoColor=38BDF8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0B0C?style=flat-square&logo=postgresql&logoColor=38BDF8)
+
+* **Enterprise Stack:** Full-stack EMS built with Spring Boot 3, Spring Data JPA, PostgreSQL, and React (Vite).
+* **Role-Based Workflows:** JWT multi-tier authentication (Admin, Manager, Employee) with attendance tracking, automated late flags, and leave approvals.
+* **Executive Analytics:** Real-time department headcount aggregations, payroll insights, and Recharts visualizations.
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Vignesh3161&show_icons=true&bg_color=135,0B0B0C,0D1B2E,093E78&border_color=1E3A5F&title_color=A3E635&text_color=E2E8F0&icon_color=38BDF8" alt="GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vignesh3161&layout=compact&langs_count=6&bg_color=135,0B0B0C,0D1B2E,093E78&border_color=1E3A5F&title_color=A3E635&text_color=E2E8F0" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Vignesh3161&background=0B0B0C&border=1E3A5F&stroke=1E3A5F&ring=A3E635&fire=38BDF8&currStreakLabel=A3E635&sideLabels=E2E8F0&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=94A3B8" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Vignesh3161&bg_color=0B0B0C&color=94A3B8&line=A3E635&point=38BDF8&area=true&area_color=093E78&border_color=1E3A5F&custom_title=30-Day%20Contribution%20Activity" alt="Contribution Graph" />
+</p>
+
+---
+
+<p align="center">
+  <i>"Writing clean, secure, and highly-scalable code to build the future of software."</i><br /><br />
+  <a href="https://linkedin.com/in/vignesh-s-software">LinkedIn</a> · <a href="mailto:vickysvignesh3161@gmail.com">vickysvignesh3161@gmail.com</a>
+</p>
+
 <div align="center">
-  <img height="150" src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExMTZ5M2lmMXZtem5nOHZ1cXloMG44bDExZ2J2OGNxeGF0Z3F6b2JiNCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/66M6ZwJkTLYikvhrqZ/giphy.gif" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0C,50:093E78,100:0F172A&height=90&section=footer" alt="Footer Banner" />
 </div>
-
-<h1 align="center">💫 Hi there! I'm Vignesh S 👋</h1>
-<p align="center">
-  <strong>Full Stack Developer | Backend & Security Architect | Systems Engineer</strong>
-</p>
-
-<p align="center">
-  <a href="https://linkedin.com/in/vignesh-s-software"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:vickysvignesh3161@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Vignesh3161"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-</p>
-
----
-
-### 🔭 About Me
-
-I am a highly motivated **Master of Computer Applications (MCA)** candidate (Graduating 2026) and a passionate **Full Stack Developer** with hands-on internship experience building production-grade distributed architectures, secure transactional systems, and real-time backend engines.
-
-* 💡 **My Passion:** Engineering bulletproof security systems, ACID-compliant databases, and low-latency APIs.
-* 🎓 **Education:** Master of Computer Applications (MCA) @ RVS College of Arts and Science, Coimbatore (CGPA: 7.8).
-* ⚡ **Fun Fact:** I love diving into cryptography, optimizing database queries, and setting up highly-available real-time message brokers.
-
----
-
-### 🛠️ Core Tech Stack
-
-<table>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40" />
-      <br />JavaScript
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40" />
-      <br />Java
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40" />
-      <br />Node.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="express" width="40" height="40" />
-      <br />Express.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original.svg" alt="spring-boot" width="40" height="40" />
-      <br />Spring Boot
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40" />
-      <br />React.js
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40" />
-      <br />PostgreSQL
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="mongodb" width="40" height="40" />
-      <br />MongoDB
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="redis" width="40" height="40" />
-      <br />Redis
-    </td>
-    <td align="center" width="96">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40" />
-      <br />Docker
-    </td>
-  </tr>
-</table>
-
-**Other Skills & Tools:** RESTful APIs, OOP, WebSockets (Socket.IO), JWT, OAuth2, RBAC, XSS & NoSQL sanitization, AES-256 Encryption, Node-cron, Postman, Git/GitHub.
-
----
-
-### 💼 Professional Experience
-
-#### **Software Developer Intern | Flare Minds Technology** *(Sep 2025 – Mar 2026)*
-> **Domain:** Backend Systems & Real-time Operations (RightTouch Project)
-* 🚀 **High Concurrency Engine:** Engineered a high-concurrency geolocation dispatch system using Node.js and MongoDB `$nearSphere` geo-spatial indexing.
-* 🔄 **Real-Time Scaling:** Implemented live driver-customer state synchronization utilizing WebSockets via Socket.IO + Redis Pub/Sub brokers across multi-instance cloud deployments.
-* 🛡️ **End-Point Hardening:** Standardized JWT/RBAC protocols and input sanitization, successfully securing 100+ endpoints from XSS, SQLi, and NoSQL injection attempts.
-* 💵 **Financial Ledgers:** Built automated, ACID-compliant transactional ledgers ensuring zero balance discrepancies during settlements.
-* ⚙️ **Automations:** Designed automated booking modes (Instant vs Scheduled), automated Node-cron job schedulers, and integrated a secure Cloudinary KYC media processing pipeline.
-
-#### **Java Development Intern | Altalya Solutions Pvt. Ltd.** *(Oct 2024 – Nov 2024)*
-* ☕ **LMS Platforms:** Programmed clean, production-ready RESTful APIs for a Java-based Learning Management System with robust global exception-handling handlers.
-* 👥 **Mentorship:** Actively conducted structured code quality reviews and guided peers on object-oriented programming principles and multi-tiered architectures.
-
----
-
-### 🚀 Production-Grade Projects
-
-#### 🏦 [Bank Management System](https://github.com/Vignesh3161/Bank_Management_System) | *Node.js, React, PostgreSQL, Redis*
-* **Core Banking Engine:** Designed an ACID-compliant core transaction engine that guarantees state persistence and atomic rollback during critical money transfers.
-* **Double-Entry Ledger:** Built a robust transaction ledger keeping zero fund discrepancies across accounts.
-* **Advanced Security Suite:** Enforced dynamic Redis-backed rate limiting (100 req/min), request replay protection (x-nonce & timestamp checking), and AES-256 symmetric encryption for private PII data.
-* **Multi-Role Dashboards:** Created 5 custom workspaces (Customer, Teller, Manager, Auditor, System Admin) securing critical operations with customized RBAC.
-
-#### 👥 [Employee Management System](https://github.com/Vignesh3161/Employee_Management_System) | *Spring Boot, React, PostgreSQL*
-* **Full-Stack Enterprise Architecture:** Built a production-grade EMS utilizing Spring Boot 3, Spring Data JPA, and React (Vite).
-* **Workflows & Roles:** Managed JWT-based multi-tier authentication (Admin, Manager, Employee) alongside fully integrated attendance tracking, automated late-flag tags, and leave requests.
-* **Analytics Engine:** Integrated a beautiful executive control dashboard featuring real-time department headcount aggregations, payroll insights, and interactive charts built with Recharts.
-
----
-
-### 📬 Let's Connect!
-
-* 💼 **LinkedIn:** [/in/vignesh-s-software](https://linkedin.com/in/vignesh-s-software)
-* 📧 **Email:** [vickysvignesh3161@gmail.com](mailto:vickysvignesh3161@gmail.com)
-* 📞 **Mobile:** +91 6379498390
-
----
-<p align="center">
-  <i>"Writing clean, secure, and highly-scalable code to build the future of software."</i>
-</p>
