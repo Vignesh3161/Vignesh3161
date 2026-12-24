@@ -1,12 +1,13 @@
-<!-- <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0C,50:093E78,100:0F172A&height=190&section=header&text=Vignesh%20S&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Backend%20%26%20Security%20Architect&descSize=15&descAlignY=58&descColor=A3E635&animation=fadeIn" alt="Vignesh S Header" />
-</div> -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0C,50:093E78,100:0F172A&height=200&section=header&text=Vignesh%20S&fontSize=44&fontColor=F8FAFC&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Python%20(FastAPI)%2C%20Node.js%2C%20React%20%26%20TypeScript&descSize=14&descAlignY=58&descColor=A3E635&animation=fadeIn" alt="Vignesh S Header" />
+</div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=ACID-Compliant+Distributed+%26+Financial+Systems;100%2B+Hardened+Endpoints+%E2%80%A2+JWT+%E2%80%A2+RBAC+%E2%80%A2+AES-256;Node.js+%E2%80%A2+Spring+Boot+3+%E2%80%A2+PostgreSQL+%E2%80%A2+Redis" alt="Tagline" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Full-Stack+Developer+%40+Flareminds+%E2%80%A2+Chennai%2C+India;Multi-Tenant+SaaS+%E2%80%A2+PostGIS+%26+pgvector+%E2%80%A2+Socket.IO+%2B+Redis;Python+(FastAPI)+%E2%80%A2+Node.js+%E2%80%A2+React+%26+TypeScript+%E2%80%A2+PostgreSQL+%E2%80%A2+AWS" alt="Developer Tagline" />
 </p>
 
 <p align="center">
+  <a href="https://my-port-folio-mu-eight.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-A3E635?style=for-the-badge&logo=vercel&logoColor=0B0B0C" alt="Portfolio" /></a>
   <a href="https://linkedin.com/in/vignesh-s-software"><img src="https://img.shields.io/badge/LinkedIn-0B0B0C?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn" /></a>
   <a href="mailto:vickysvignesh3161@gmail.com"><img src="https://img.shields.io/badge/Email-0B0B0C?style=for-the-badge&logo=gmail&logoColor=A3E635" alt="Email" /></a>
   <a href="https://github.com/Vignesh3161"><img src="https://img.shields.io/badge/GitHub-0B0B0C?style=for-the-badge&logo=github&logoColor=F8FAFC" alt="GitHub" /></a>
@@ -17,64 +18,85 @@
 
 ### 👋 About Me
 
-Backend-focused **Full Stack Developer** and **MCA '26 graduate** (RVS College of Arts and Science, Coimbatore · CGPA 7.8) specializing in distributed architectures, ACID-compliant transactional engines, and zero-trust API security.
+**Full-Stack Developer** based in **Chennai, Tamil Nadu, India** with an **MCA (CGPA 8.2)** and **1+ year** of end-to-end production delivery at **Flareminds Technology Pvt. Ltd.** (promoted from Intern to Full-Time Software Developer). I build **React / TypeScript** frontends alongside **Python (FastAPI)** and **Node.js** backends on **PostgreSQL** and **MongoDB**, deployed on **AWS**.
 
-* 🔐 **Security Engineering:** Hardening APIs with JWT, OAuth2, RBAC, AES-256 encryption, and `x-nonce` replay defense.
-* ⚡ **Real-Time & Distributed Systems:** Scaling multi-instance synchronization via Socket.IO, Redis Pub/Sub, and geospatial indexing.
-* 🏦 **Transactional Integrity:** Designing double-entry financial ledgers and atomic database workflows with zero drift.
+* 🏛️ **Multi-Tenant SaaS & Security:** PostgreSQL Row-Level Security (RLS), scoped RBAC, SSRF-hardened proxies, Argon2/JWT rotation, and TOTP MFA.
+* 🌍 **Geospatial & Real-Time Systems:** PostGIS 38-district GeoJSON scoping, MongoDB `2dsphere` dispatch, and Socket.IO + Redis Pub/Sub synchronization.
+* 🏦 **Transactional & AI Engineering:** Integer-paise double-entry ledgers, idempotent wallets, and hybrid `pgvector` + full-text RAG pipelines.
 
 ---
 
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,java,nodejs,express,spring,react,postgres,mongodb,redis,docker,git,postman&perline=6&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=py,fastapi,nodejs,ts,react,redux,java,spring,postgres,mongodb,redis,aws,nginx,docker,git,postman&perline=8&theme=dark" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
-  <kbd>RESTful APIs</kbd> <kbd>Socket.IO</kbd> <kbd>Redis Pub/Sub</kbd> <kbd>JWT &amp; OAuth2</kbd> <kbd>RBAC</kbd> <kbd>AES-256</kbd> <kbd>XSS / SQLi / NoSQLi Defense</kbd> <kbd>Node-cron</kbd>
+  <kbd>SQLAlchemy &amp; Alembic</kbd> <kbd>Celery</kbd> <kbd>PostGIS &amp; pgvector</kbd> <kbd>PostgreSQL RLS</kbd> <kbd>Socket.IO &amp; SSE</kbd> <kbd>PM2 &amp; GitHub Actions</kbd> <kbd>Playwright · pytest · Vitest</kbd> <kbd>Razorpay &amp; FCM</kbd>
 </p>
 
 ---
 
 ### 💼 Experience
 
-#### 🚀 Software Developer Intern — **Flare Minds Technology**
-> `Sep 2025 – Mar 2026` · *Backend Systems & Real-Time Operations (RightTouch)*
+#### 🚀 Software Developer — **Flareminds Technology Pvt. Ltd., Chennai**
+> `Sep 2025 – Present` · *Intern (Sep 2025 – Mar 2026) → Full-Time (Apr 2026 – Present)*
 
-* Engineered a high-concurrency geolocation dispatch engine using **Node.js** and **MongoDB `$nearSphere`** indexing.
-* Scaled live driver–customer synchronization using **Socket.IO + Redis Pub/Sub** across multi-instance cloud deployments.
-* Standardized JWT/RBAC and input sanitization, securing **100+ endpoints** against XSS, SQLi, and NoSQL injection.
-* Built ACID-compliant settlement ledgers with zero discrepancies, automated `Node-cron` bookings, and a Cloudinary KYC media pipeline.
+* **SPL Gain** *(Python, FastAPI, PostgreSQL/PostGIS, React, TypeScript, AWS Lightsail)* — Built APIs for customer, dealer, and admin apps (`SMS OTP`, revocable JWT, 4-role RBAC), 38-district GeoJSON/PostGIS serviceability, advisory-lock dealer dispatch, and idempotent wallet/withdrawal ledgers.
+* **HRMS SaaS Platform** *(Python, FastAPI, PostgreSQL RLS, Socket.IO, AWS)* — Architected multi-tenant platform/org/branch isolation with Row-Level Security, atomic org setup, SSRF-hardened document proxy, ACID HR engines, and PII-stripped Socket.IO alerts.
+* **RightTouch** *(Node.js, Express, MongoDB `2dsphere`, React, Socket.IO, Redis, AWS)* — Built geospatial technician matching, real-time job sync, FCM push alerts, settlement ledgers, XSS/NoSQLi hardening, and Nginx/SSL/PM2 zero-downtime reloads.
 
-#### ☕ Java Development Intern — **Altalya Solutions Pvt. Ltd.**
+#### ☕ Java Development Intern — **Altalya Solutions Pvt. Ltd., Tiruppur**
 > `Oct 2024 – Nov 2024` · *Enterprise LMS Backend*
 
-* Built modular, production-ready RESTful APIs for a Java-based Learning Management System with global exception handling.
-* Conducted peer code reviews to enforce clean OOP design and multi-tiered architecture standards.
+* Built Java REST APIs for a Learning Management System with SQL data access, input validation, and structured exception handling.
+* Applied OOP and clean controller–service–repository layering during peer code reviews.
 
 ---
 
 ### 🏗️ Featured Projects
 
-#### 🏦 [Bank Management System](https://github.com/Vignesh3161/Bank_Management_System)
-![Node.js](https://img.shields.io/badge/Node.js-0B0B0C?style=flat-square&logo=nodedotjs&logoColor=A3E635)
+#### 🧠 DocuMind AI — RAG Document Assistant
+![Python](https://img.shields.io/badge/Python-0B0B0C?style=flat-square&logo=python&logoColor=38BDF8)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B0B0C?style=flat-square&logo=fastapi&logoColor=A3E635)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL_+_pgvector-0B0B0C?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![Celery](https://img.shields.io/badge/Celery_+_Redis-0B0B0C?style=flat-square&logo=redis&logoColor=FB7185)
 ![React](https://img.shields.io/badge/React-0B0B0C?style=flat-square&logo=react&logoColor=38BDF8)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0B0C?style=flat-square&logo=postgresql&logoColor=38BDF8)
-![Redis](https://img.shields.io/badge/Redis-0B0B0C?style=flat-square&logo=redis&logoColor=F87171)
 
-* **Core Banking & Double-Entry Ledger:** ACID-compliant transaction engine with atomic rollbacks and zero balance drift.
-* **Defense-in-Depth Security:** Dynamic Redis rate limiting (`100 req/min`), `x-nonce` + timestamp replay protection, and AES-256 PII encryption.
-* **5 RBAC Portals:** Isolated workspaces for Customer, Teller, Manager, Auditor, and System Admin roles.
+* **Async Ingestion:** Celery workers handling PDF validation, OCR fallback, chunking, and vector embeddings.
+* **Hybrid RAG & Streaming:** `pgvector` semantic search + full-text rank fusion with cited SSE streaming answers and cost tracking.
+* **Zero-Trust Auth:** Argon2 password hashing, JWT with rotating refresh tokens, and per-IP rate limits.
+
+#### 🏦 [Bank Management System — AI Core Banking](https://github.com/Vignesh3161/Bank_Management_System)
+![FastAPI](https://img.shields.io/badge/FastAPI-0B0B0C?style=flat-square&logo=fastapi&logoColor=A3E635)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-0B0B0C?style=flat-square&logo=python&logoColor=38BDF8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0B0C?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-0B0B0C?style=flat-square&logo=googlegemini&logoColor=A3E635)
+![React](https://img.shields.io/badge/React-0B0B0C?style=flat-square&logo=react&logoColor=38BDF8)
+
+* **Double-Entry Ledger:** Integer-paise money arithmetic, idempotency keys, fund holds, and maker-checker approvals.
+* **Security & Payments:** Fraud scoring, hash-chained audit logs, TOTP MFA, and UPI/QR payments across 6 access roles.
+* **Grounded AI Insights:** Role-aware Gemini AI insights backed by ledger data with deterministic rule-based fallback (`pytest` tested).
+* 🔗 [**Live Demo**](https://bank-management-system-19dp.onrender.com/) · [**Source Code**](https://github.com/Vignesh3161/Bank_Management_System)
 
 #### 👥 [Employee Management System](https://github.com/Vignesh3161/Employee_Management_System)
-![Spring Boot 3](https://img.shields.io/badge/Spring_Boot_3-0B0B0C?style=flat-square&logo=springboot&logoColor=A3E635)
-![React](https://img.shields.io/badge/React_Vite-0B0B0C?style=flat-square&logo=react&logoColor=38BDF8)
+![Java](https://img.shields.io/badge/Java-0B0B0C?style=flat-square&logo=openjdk&logoColor=F8FAFC)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-0B0B0C?style=flat-square&logo=springboot&logoColor=A3E635)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0B0C?style=flat-square&logo=postgresql&logoColor=38BDF8)
+![React](https://img.shields.io/badge/React-0B0B0C?style=flat-square&logo=react&logoColor=38BDF8)
 
-* **Enterprise Stack:** Full-stack EMS built with Spring Boot 3, Spring Data JPA, PostgreSQL, and React (Vite).
-* **Role-Based Workflows:** JWT multi-tier authentication (Admin, Manager, Employee) with attendance tracking, automated late flags, and leave approvals.
-* **Executive Analytics:** Real-time department headcount aggregations, payroll insights, and Recharts visualizations.
+* **Layered Enterprise Core:** Spring Boot, Spring Security, and Hibernate ORM persistence on PostgreSQL.
+* **Workforce Workflows:** Stateless JWT role-based access control, automated leave balance tracking, and department attendance management.
+* 🔗 [**Live Demo**](https://employee-management-system-p86u.onrender.com/) · [**Source Code**](https://github.com/Vignesh3161/Employee_Management_System)
+
+---
+
+### 🎓 Education & Certification
+
+* **Master of Computer Applications (MCA)** — RVS College of Arts and Science, Coimbatore (`2024 – 2026` · **CGPA 8.2**)
+* **B.Com (Information Technology)** — RVS College of Arts and Science, Coimbatore (`2021 – 2024` · **CGPA 7.8**)
+* **Java Full Stack Development Certification** — Altalya Solutions (`Jan 2024 – Aug 2024`)
 
 ---
 
@@ -97,7 +119,9 @@ Backend-focused **Full Stack Developer** and **MCA '26 graduate** (RVS College o
 
 <p align="center">
   <i>"Writing clean, secure, and highly-scalable code to build the future of software."</i><br /><br />
-  <a href="https://linkedin.com/in/vignesh-s-software">LinkedIn</a> · <a href="mailto:vickysvignesh3161@gmail.com">vickysvignesh3161@gmail.com</a>
+  <a href="https://my-port-folio-mu-eight.vercel.app/">Portfolio</a> ·
+  <a href="https://linkedin.com/in/vignesh-s-software">LinkedIn</a> ·
+  <a href="mailto:vickysvignesh3161@gmail.com">vickysvignesh3161@gmail.com</a>
 </p>
 
 <div align="center">
